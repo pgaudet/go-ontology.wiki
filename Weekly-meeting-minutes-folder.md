@@ -1,1 +1,1 @@
-[Weekly-meeting-minutes](Weekly meeting minutes folder) 
+[[Weekly-meeting-minutes|Weekly meeting minutes folder]]
