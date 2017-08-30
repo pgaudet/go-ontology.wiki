@@ -1,3 +1,3 @@
-Ontology
-Annotation
-Consortium meetings
+* Ontology
+* Annotation
+* Consortium meetings
